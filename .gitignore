@@ -1,0 +1,30 @@
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment variables & IDE
+.env
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Output lokal (tetap pertahankan struktur foldernya)
+outputs/*
+!outputs/.gitkeep
+
+# Hapus tanda '#' di dua baris bawah jika model ONNX diunduh via model_downloader.py
+# models/*.onnx
+# !models/.gitkeep

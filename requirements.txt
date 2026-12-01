@@ -1,0 +1,4 @@
+# Lokal (Windows/Linux/macOS). Untuk webcam + jendela preview pakai opencv-python (BUKAN -headless).
+opencv-python>=4.8.0
+numpy>=1.23
+# Di Google Colab: opencv-python & numpy sudah terpasang, tidak perlu pip install.
